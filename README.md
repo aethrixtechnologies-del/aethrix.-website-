@@ -1,2 +1,1 @@
-# aethrix.-website-
-official aethrix website 
+welcome to the official aetherix website
